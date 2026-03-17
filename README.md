@@ -1,23 +1,47 @@
-# Design Patterns Lab (Java)
+# Design Pattern Practise (Java)
 
-This repository contains small Java examples and lab exercises focused on software design patterns and SOLID principles.
+This repository includes hands-on Java implementations of core design patterns and SOLID-oriented lab exercises.  
+It is maintained as part of my regular software design practice routine.
 
-## Content
+## Highlights
 
-- Creational patterns: `Factory`, `AbstractFactory`, `Builder`, `Singleton` (currently under `Singelton` folder name)
-- Structural patterns: `Adapter`, `Bridge`, `Composite`
-- Additional lab practices under `Lab1` to `Lab5` and `Quiz_Practise`
+- Covers multiple GoF patterns with runnable examples
+- Includes object-oriented design exercises from `Lab1` to `Lab5`
+- Organized by pattern and example folders for quick navigation
 
-## Project Structure
+## Implemented Patterns
 
-- Source root: `src/`
-- Package naming currently follows folder structure (for example `Lab4.Example1`, `Factory.Example2`)
+### Creational
 
-## Run
+- `Factory`
+- `AbstractFactory`
+- `Builder`
+- `Singleton` (currently located under `Singelton` folder name)
 
-Open the project in IntelliJ IDEA and run the desired `Main` or `Client` class from the corresponding package.
+### Structural
 
-## Note on Naming
+- `Adapter`
+- `Bridge`
+- `Composite`
 
-Some package/folder names are intentionally kept as-is to preserve existing imports and references.  
-If needed, they can be normalized to Java conventions (lowercase package names and typo fixes) in a separate refactor step.
+## Repository Structure
+
+- `src/Factory/` - Factory Method examples
+- `src/AbstractFactory/` - Abstract Factory examples
+- `src/Builder/` - Builder examples
+- `src/Adapter/` - Adapter examples
+- `src/Bridge/` - Bridge examples
+- `src/Composite/` - Composite examples
+- `src/Lab1` ... `src/Lab5` - additional assignments and practice tasks
+- `src/Quiz_Practise/` - SOLID and IoC practice
+
+## How to Run
+
+1. Open the project in IntelliJ IDEA.
+2. Choose a package (for example `Factory.Example1`).
+3. Run the corresponding `Main`, `Client`, or `Test` class.
+
+## Technical Notes
+
+- Package names currently follow the original course/lab naming style.
+- A future refactor can normalize naming conventions (for example lowercase package names and typo cleanup) without changing project intent.
